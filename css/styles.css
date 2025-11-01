@@ -1,0 +1,52 @@
+:root{
+  --primary:#0d6efd;
+  --muted:#6c757d;
+  --accent:#6f42c1;
+}
+body{font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+.hero{background: linear-gradient(120deg, rgba(13,110,253,0.08), rgba(111,66,193,0.04));}
+h1.display-5{color:var(--primary)}
+.text-purple{color:var(--accent)}
+
+/* Perfil */
+.profile-img{
+  width:200px;
+  height:200px;
+  max-width:100%;
+  border-radius:50%;
+  object-fit:cover;
+  box-shadow: none; /* sin sombra */
+  border: none; /* sin borde */
+  background-color: transparent; /* fondo transparente */
+}
+/* imagen como bloque (evita offsets) */
+.profile-img{display:block}
+
+/* contenedor de la foto: fondo transparente */
+.profile-container{background:transparent;padding:0}
+
+/* Tarjetas */
+.card img{height:200px; object-fit:cover}
+
+/* Footer: color global y enlaces */
+footer,
+footer.bg-dark,
+footer.bg-light{
+  background-color:#073D8E !important;
+  color:#fff !important;
+}
+footer a{color:rgba(255,255,255,0.95)}
+footer a:hover{color:#e6f0ff}
+
+/* Responsive tweaks */
+@media (max-width:576px){
+  .card img{height:150px}
+}
+
+/* Ajuste de tamaño para la imagen de perfil en móviles */
+@media (max-width:576px){
+  .profile-img{width:140px;height:140px}
+}
+
+/* Utility */
+.lead{color:var(--muted)}

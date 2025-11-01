@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portafolio - Nombre Apellido</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Mi Portafolio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Proyectos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">Sobre mí</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+  <header class="hero bg-light text-dark py-5">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center gap-4">
+          <!-- foto: img/Juanjo.png -->
+          <div class="flex-shrink-0 text-center align-self-center profile-container">
+            <img src="img/Juanjo.png" alt="Foto de perfil Juanjo" class="profile-img" id="profileImg">
+          </div>
+
+          <div class="text-center text-md-start">
+            <h1 class="display-5 fw-bold mb-1">Juan José Jimenez Ortiz</h1>
+            <p class="lead mb-3">Desarrollador | Data Manager | Coordinador de proyectos</p>
+            <a class="btn btn-primary btn-lg" href="projects.html">Ver proyectos</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="py-5">
+      <div class="container">
+        
+        <section id="about" class="mb-5">
+          <h2 class="h3 mb-3">Sobre mí</h2>
+          <p>Soy un profesional apasionado por la innovación, la tecnología y el aprendizaje continuo. Mi experiencia combina la gestión de proyectos con el análisis de datos para impulsar decisiones estratégicas, procesos más eficientes y culturas organizacionales basadas en evidencia. </p>
+            <p>He liderado iniciativas orientadas a la transformación digital y la alfabetización tecnológica en contextos educativos, creando soluciones que conectan a las personas con el valor de los datos. Creo firmemente que la tecnología tiene sentido cuando mejora la forma en que aprendemos, colaboramos y generamos impacto.</p>
+            <p>Actualmente curso estudios en Desarrollo de Software, ampliando mi visión técnica y fortaleciendo mi capacidad para diseñar e implementar soluciones digitales que integren datos, experiencia de usuario e innovación. Esta formación complementa mi enfoque analítico y me permite conectar la estrategia con la ejecución tecnológica.</p>
+        </section>
+
+        
+        <section id="skills" class="mb-5">
+          <h2 class="h3 mb-3">Habilidades</h2>
+          <div class="row g-4">
+            
+            <div class="col-12 col-md-6">
+              <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                  <h5 class="card-title">Habilidades blandas</h5>
+                  <ul class="list-unstyled mt-3 mb-0">
+                    <li class="mb-2">🤝 <strong>Liderazgo colaborativo</strong>: Me gusta impulsar el trabajo en equipo y construir soluciones con otros.</li>
+                    <li class="mb-2">💡 <strong>Pensamiento crítico y analítico</strong>: Disfruto entender los problemas y diseñar soluciones basadas en datos.</li>
+                    <li class="mb-2">🗣️ <strong>Comunicación asertiva</strong>: Valoro la claridad y empatía al transmitir ideas y coordinar proyectos.</li>
+                    <li class="mb-2">🚀 <strong>Gestión del cambio y adaptabilidad</strong>: Me adapto fácilmente a nuevos entornos, herramientas y retos.</li>
+                    <li class="mb-2">🎯 <strong>Orientación a resultados</strong>: Trabajo con enfoque en objetivos y mejora continua.</li>
+                    <li class="mb-2">🌱 <strong>Aprendizaje continuo</strong>: Mantengo una mentalidad curiosa y abierta al cambio tecnológico.</li>
+                    <li class="mb-2">🤔 <strong>Resolución de problemas</strong>: Disfruto analizar, estructurar y resolver desafíos complejos.</li>
+                    <li class="mb-0">🧩 <strong>Pensamiento sistémico</strong>: Conecto los datos, las personas y los procesos para generar impacto.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            
+            <div class="col-12 col-md-6">
+              <div class="card h-100 shadow-sm">
+                <div class="card-body">
+                  <h5 class="card-title">Habilidades técnicas</h5>
+                  <ul class="list-unstyled mt-3 mb-0">
+                    <li class="mb-2"><i class="fa-solid fa-code me-2"></i><strong>C#</strong>: Desarrollo de aplicaciones de escritorio con Windows Forms y conexión a SQL Server.</li>
+                    <li class="mb-2"><i class="fa-brands fa-python me-2"></i><strong>Python</strong>: Análisis de datos, automatización y notebooks en Google Colab.</li>
+                    <li class="mb-2"><i class="fa-solid fa-database me-2"></i><strong>SQL</strong> (PostgreSQL, SQL Server, MySQL): Modelado de bases de datos, consultas avanzadas, normalización y vistas.</li>
+                    <li class="mb-2"><i class="fa-brands fa-js me-2"></i><strong>JavaScript</strong>: Creación de interfaces interactivas y manipulación del DOM.</li>
+                    <li class="mb-2"><i class="fa-brands fa-bootstrap me-2"></i><strong>Bootstrap 5</strong>: Desarrollo de interfaces modernas y adaptables.</li>
+                    <li class="mb-2"><i class="fa-brands fa-js me-2"></i><strong>jQuery</strong>: Implementación de efectos, animaciones y ventanas modales.</li>
+                    <li class="mb-2"><i class="fa-solid fa-chart-column me-2"></i><strong>Power BI</strong>: Creación de dashboards, medidas DAX y visualizaciones interactivas.</li>
+                    <li class="mb-2"><i class="fa-brands fa-github me-2"></i><strong>GitHub</strong>: Control de versiones y despliegue en GitHub Pages.</li>
+                    <li class="mb-2"><i class="fa-brands fa-microsoft me-2"></i><strong>Microsoft 365</strong> y <strong>Power Automate</strong>: Automatización de procesos y flujos de trabajo colaborativos.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+        <section class="text-center my-5">
+          <a class="btn btn-outline-primary btn-lg" href="projects.html">Explorar proyectos</a>
+        </section>
+      </div>
+    </main>
+
+    
+    <footer id="contact" class="bg-dark text-light py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h5>Contacto</h5>
+            <p class="mb-1">Correo: <a href="mailto:juan.jimenez477@pascualbravo.edu.co" class="text-decoration-none text-light">juan.jimenez477@pascualbravo.edu.co</a></p>
+            <p class="mb-0">Teléfono: +57 300 000 0000</p>
+          </div>
+          <div class="col-md-6 text-md-end mt-3 mt-md-0">
+            <a class="text-light me-3" href="https://github.com/Juanj15" aria-label="GitHub"><i class="fa-brands fa-github fa-lg"></i></a>
+            <a class="text-light me-3" href="https://www.linkedin.com/in/juan-jose-jimenez-ortiz-92952b218" aria-label="LinkedIn"><i class="fa-brands fa-linkedin fa-lg"></i></a>
+            <a class="text-light" href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter fa-lg"></i></a>
+          </div>
+        </div>
+        <div class="text-center mt-3 small">© 2025 Juan José Jimenez</div>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Fallback: usar la copia en la raíz si la imagen en img/ no existe
+      (function(){
+        var img = document.getElementById('profileImg');
+        if(!img) return;
+        img.onerror = function(){ this.src = 'Juanjo.png'; };
+      })();
+    </script>
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
